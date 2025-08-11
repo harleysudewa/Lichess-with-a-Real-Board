@@ -1,0 +1,13 @@
+opencv-python
+numpy
+python-chess
+scikit-image
+requests
+python-dotenv
+google-genai
+berserk
+pyserial
+pydobotplus
+pyttsx3
+# Windows-only camera device discovery
+pygrabber; platform_system == "Windows"
